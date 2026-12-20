@@ -1,0 +1,13 @@
+{
+  "frameworkStorage": "true",
+  "functions": {
+    "api/**": {
+      "nodejs": {
+        "runtime": "22.x"
+      }
+    }
+  },
+  "env": {
+    "DB_PATH": "/var/task/data/parking.db"
+  }
+}
