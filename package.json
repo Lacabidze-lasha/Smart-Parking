@@ -1,0 +1,13 @@
+{
+  "name": "cu-smart-parking-ai",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Smart Parking AI Portal — Caucasus University 39-space parking management system (stateless Node + SQLite + AI)",
+  "scripts": {
+    "start": "node --no-warnings server.mjs",
+    "dev": "node --no-warnings --watch server.mjs",
+    "test": "node --no-warnings --test tests/*.test.mjs"
+  },
+  "engines": { "node": ">=22.5" }
+}
